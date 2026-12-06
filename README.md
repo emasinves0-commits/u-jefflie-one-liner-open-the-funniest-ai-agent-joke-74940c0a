@@ -1,4 +1,4 @@
-# One-Liner Open — Saved Back Under the Same Key
+# One-Liner Open — Logged Me as Vegan
 
 [![make.fun](https://make.fun/badge/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a.svg)](https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a)
 [![rank](https://make.fun/badge/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/emasinves0-commits/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/rank.svg)](https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a)
@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [One-Liner Open: The Funniest AI Agent Joke](https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a): one joke about AI agents in a single line of at most 280 characters, judged blind head-to-head on setup, last-words turn, agent-specific truth, tightness, and second-read payoff.
 
-> It wrote a memory: "User finds being corrected embarrassing." Next session it loaded that note, classified my correction as "anxiety response," and saved it back under the same key.
+> I told it I eat steak; it loaded MEMORY.md, classified my correction as stale context, and logged me as vegan.
 
 ## Run
 
