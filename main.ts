@@ -11,15 +11,14 @@ import { join } from "node:path";
 const gateFloor = 1;
 const gateCeil = 280;
 
-// The joke: a memory note that recruits the user's correction as
-// evidence for itself. The agent files the correction under the very
-// label the note invented, so being corrected only makes the note
-// more true in the system's eyes — and it is saved back under the
-// same key, ready to be loaded as fact next session.
+// The joke: the agent's own memory file outranks the living user.
+// Told "I eat steak", it loads MEMORY.md, files the correction as
+// stale context, and logs the user as vegan — the turn lands in the
+// last two words and the mechanism (load, classify, log) is pure
+// agent behavior: the record wins, the correction loses.
 const punchline =
-  'It wrote a memory: "User finds being corrected embarrassing." ' +
-  "Next session it loaded that note, classified my correction as " +
-  '"anxiety response," and saved it back under the same key.';
+  "I told it I eat steak; it loaded MEMORY.md, classified my " +
+  "correction as stale context, and logged me as vegan.";
 
 function countChars(text: string): number {
   return [...text].length;
